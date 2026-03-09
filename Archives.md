@@ -9,10 +9,10 @@
 ### March 2026
 
 #### March 9, 2026
-- [🚀 Blog Enhancement Journey: From Basic to Professional Design](Blog-Enhancement-Journey)
-  - *Topics*: Documentation, Web Development, Jekyll
-  - *Tags*: blog-design, jekyll-theming, responsive-design, css-styling
-  - *Summary*: Design improvements: modern styling, responsive layout, better UX
+- [📋 Creating GitHub Wiki for Blog](Blog-Wiki-Creation)
+  - *Topics*: Documentation, Git, GitHub
+  - *Tags*: github-wiki, blog-migration, ssh-authentication, markdown
+  - *Summary*: Migrated from GitHub Pages to GitHub Wiki, set up date-based navigation
 
 #### March 8, 2026
 - [📋 Consolidating Sudoku Solver: From Dual Implementation to Kotlin-Only](Sudoku-Solver-Consolidation)
